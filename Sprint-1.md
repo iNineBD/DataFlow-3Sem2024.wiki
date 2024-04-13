@@ -4,9 +4,10 @@
 O objetivo da primeira Sprint é desenvolver uma funcionalidade abrangente e flexível de gestão de metadados, direcionada aos parceiros da landing zone, que permita carregar arquivos CSV, visualizar e editar as informações, além de garantir o armazenamento seguro e organizado dos metadados em uma base central.
 
 # 💡Diagrama de Entidade de Relacionamento (DER)
+## Modelo Conceitual
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/1950465b-b1b8-4184-a91d-a55f5a1c6f2e)
 
-# 🗂️ Modelo Relacional
+## Modelo Físico 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/c37c36f3-8442-41b2-8f5b-3f20878c417e)
 
 # 📺Protótipos de Tela 
