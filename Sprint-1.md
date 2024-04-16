@@ -38,13 +38,15 @@ https://github.com/iNineBD/DataFlow-3Sem2024/assets/127275110/0ad39d69-5da8-49c8
 
 * Este erro é apresentado quando o usuário não preenche o campo "tamanho Máximo" do metadado que foi listado como ativo
 
-![Erro - Metadado do tipo TEXTO com tamanhoMaximo nao inteiro](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127275110/7333acfa-cf7f-4214-8e72-372f94f82c93)
+![Erro - Metadado do tipo TEXTO com tamanhoMaximo não inteiro](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127275110/7333acfa-cf7f-4214-8e72-372f94f82c93)
 
 # 📝Conclusão da Sprint
 Ao término da primeira sprint, conseguimos alcançar todos os objetivos definidos nas user stories. Desenvolvemos com sucesso uma funcionalidade abrangente e flexível de gestão de metadados para os parceiros da landing zone.
 
 Nossa equipe implementou com sucesso funcionalidades que permitem aos parceiros carregar arquivos CSV e XLS, visualizar, editar e excluir as informações conforme necessário. Além disso, garantimos um armazenamento organizado dos metadados em uma base centralizada.
 
-# 📉Burndown (Clique para Saber Mais)
+# 🗓️ClickUp [Clique aqui para saber mais](https://sharing.clickup.com/9014018291/l/h/6-901402031898-1/593ce5b9097067b)
+
+# 📉Burndown (Clique aqui para saber mais)
 
 [![Imagem do WhatsApp de 2024-04-13 à(s) 21 52 53_66621fc5](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127275110/db1fab89-6383-48a3-b837-6f3045f71806)](https://1drv.ms/x/s!Am8LAnj9F_r0gUNhCUxro9fZBKJa?e=dhh3cz)
