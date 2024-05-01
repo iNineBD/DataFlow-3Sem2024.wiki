@@ -7,10 +7,8 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 # 💡Atualização do Diagrama de Entidade de Relacionamento (DER)
 ## Modelo Conceitual
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/1950465b-b1b8-4184-a91d-a55f5a1c6f2e)
 
 ## Atualização do Modelo Lógico
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/c37c36f3-8442-41b2-8f5b-3f20878c417e)
 
 # 📺Tela 
 
