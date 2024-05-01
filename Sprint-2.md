@@ -12,8 +12,6 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 # 📺Tela 
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/7781bd80-a500-44bf-ba27-c1e497cc4807)
-
 # 📝Conclusão da Sprint
 Ao término da sprint, alcançamos todos os objetivos estabelecidos. Desenvolvemos uma funcionalidade completa e flexível para os parceiros da categoria Bronze, focada na gestão eficiente de registros e identificadores únicos.
 
