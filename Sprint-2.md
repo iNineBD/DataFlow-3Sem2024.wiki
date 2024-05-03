@@ -16,6 +16,20 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 # 📺Tela 
 
+* Tela de login, o usuário pode realizar seu acesso na plataforma DataFlow a partir de seu e-mail e senha previamente cadastrados, ou realizar seu primeiro acesso no link acima do botão "Entrar". 
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/5a8d573e-663b-4c54-864f-50b9a44e4ecd)
+
+* Tela Cadastro, onde o master realiza o cadastro dos usuários com suas informações básicas, após isso será enviado um e-mail com o token necessário para validar o primeiro acesso do novo usuário.
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/72af4efd-bd35-42f9-b386-81d56f14dfed)
+
+* Tela de primeiro acesso, onde o novo usuário irá preencher e confirmar seus dados, fornecer o token de validação recebido por e-mail, para então ter acesso ao sistema.
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/e3940ec7-c13e-4674-b6aa-264d4fb59ed1)
+
+*Tela de Navegação, ao selecionar um arquivo, o usuário pode escolher em qual etapa poderá realizar alterações, de acordo com os níveis de permissão dados pelo master.
+![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/125521054/dbcfdc7d-f0fa-4133-91fd-c1904b99ecdf)
+
+
 # 📝Conclusão da Sprint
 Ao término da sprint, alcançamos todos os objetivos estabelecidos. Desenvolvemos uma funcionalidade completa e flexível para os parceiros da categoria Bronze, focada na gestão eficiente de registros e identificadores únicos.
 
