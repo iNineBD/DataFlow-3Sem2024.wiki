@@ -17,7 +17,6 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 # 📺Tela 
 
 * Tela de login, o usuário pode realizar seu acesso na plataforma DataFlow a partir de seu e-mail e senha previamente cadastrados, ou realizar seu primeiro acesso no link acima do botão "Entrar". 
-
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/5a8d573e-663b-4c54-864f-50b9a44e4ecd)
 
 * Tela Cadastro, onde o master realiza o cadastro dos usuários com suas informações básicas, após isso será enviado um e-mail com o token necessário para validar o primeiro acesso do novo usuário.
