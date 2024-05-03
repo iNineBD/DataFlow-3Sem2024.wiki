@@ -26,7 +26,7 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 * Tela de primeiro acesso, onde o novo usuário irá preencher e confirmar seus dados, fornecer o token de validação recebido por e-mail, para então ter acesso ao sistema.
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/e3940ec7-c13e-4674-b6aa-264d4fb59ed1)
 
-*Tela de Navegação, ao selecionar um arquivo, o usuário pode escolher em qual etapa poderá realizar alterações, de acordo com os níveis de permissão dados pelo master.
+* Tela de Navegação, ao selecionar um arquivo, o usuário pode escolher em qual etapa poderá realizar alterações, de acordo com os níveis de permissão dados pelo master.
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/125521054/dbcfdc7d-f0fa-4133-91fd-c1904b99ecdf)
 
 
