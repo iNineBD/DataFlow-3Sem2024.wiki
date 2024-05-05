@@ -38,11 +38,13 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 * Avisos de Aprovado ou Reprovado
 
-![april_2024-05-05-13-27-36-041](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/50774311-80c0-4171-8059-2d7568372113)
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/21555aa6-acd1-4ce9-9280-b0a34927fab4)
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/ad07ff6c-9fee-4c98-a1ad-7505b9345c83)
 
 * Tela Bronze Zone, o usuário irá realizar o agrupamento das colunas, ou seja, ele seleciona as colunas que possuem relação entre si.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/3c98ba3b-cade-4ee9-9192-573d0fa05a9a)
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/4451d048-0f99-47d3-8a9f-d24897f6701a)
 
 * Demonstração de funcionamento - Bronze Zone
 
