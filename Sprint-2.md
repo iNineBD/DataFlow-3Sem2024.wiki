@@ -34,7 +34,7 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 * Tela de Validação Bronze Zone, o usuário responsável pela Bronze Zone devera verificar os dados e decidir se o que foi feito esta correto ou reprovado. Se reprovado o arquivo retorna para Landing Zone, se aprovado ele irá para Bronze Zone.
 
-![IMG-20240505-WA0008](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/4ecf019e-1498-4075-bc84-f41a783b88c3)
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/605bdd45-60b4-40e4-b68f-b811c4f3d4ac)
 
 * Avisos de Aprovado ou Reprovado
 
@@ -42,7 +42,7 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 * Tela Bronze Zone, o usuário irá realizar o agrupamento das colunas, ou seja, ele seleciona as colunas que possuem relação entre si.
 
-![IMG-20240505-WA0009](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/18440ac7-d20c-43f4-84cf-9938e8bcb3f0)
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/3c98ba3b-cade-4ee9-9192-573d0fa05a9a)
 
 * Demonstração de funcionamento - Bronze Zone
 
