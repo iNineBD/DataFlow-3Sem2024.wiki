@@ -16,19 +16,19 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 # 📺Telas 
 
-* Tela de Login, o usuário pode realizar seu acesso na plataforma DataFlow a partir de seu e-mail e senha previamente cadastrados, ou realizar seu primeiro acesso no link acima do botão "Entrar". 
+* Tela de Login, o usuário pode realizar seu acesso na plataforma DataFlow a partir de seu e-mail e senha previamente cadastrados ou realizar seu primeiro acesso no link acima do botão "Entrar". 
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/5a8d573e-663b-4c54-864f-50b9a44e4ecd)
 
-* Tela de Cadastro, onde o master realiza o cadastro dos usuários com suas informações básicas, após isso será enviado um e-mail com o token necessário para validar o primeiro acesso do novo usuário.
+* Tela de Cadastro, onde o master realiza o cadastro dos usuários com suas informações básicas, após isso será enviado um e-mail com o token, necessário para validar o primeiro acesso do novo usuário.
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/9235ee49-0132-4c48-b375-aae062c5da41)
 
-* Tela de Primeiro Acesso, onde o novo usuário irá preencher e confirmar seus dados, fornecer o token de validação recebido por e-mail, para então ter acesso ao sistema.
+* Tela de Primeiro Acesso, onde o novo usuário irá preencher e confirmar seus dados, fornecer o token de validação recebido por e-mail para então ter acesso ao sistema.
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/e3940ec7-c13e-4674-b6aa-264d4fb59ed1)
 
-* Tela de Navegação, ao selecionar um arquivo, o usuário pode escolher em qual etapa poderá realizar alterações, de acordo com os níveis de permissão dados pelo master.
+* Tela de Navegação, ao selecionar um arquivo, o usuário pode escolher em qual etapa poderá realizar alterações, de acordo com os níveis de permissão cedidos pelo master.
 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/125521054/dbcfdc7d-f0fa-4133-91fd-c1904b99ecdf)
 
@@ -45,6 +45,14 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 * Tela Bronze Zone, o usuário irá realizar o agrupamento das colunas, ou seja, ele seleciona as colunas que possuem relação entre si.
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/e75074b6-b9c1-45fc-9f78-b67dcfdc9948)
+
+* Tela Visualizar Hash, o usuário poderá visualizar os metadados definidos na Bronze Zone que compõe o hash.
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/160470d3-6dbd-45c1-892b-f188a676a62b)
+
+* Tela Editar Hash, o usuário poderá editar os metadados definidos na Bronze Zone que compõe o hash.
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/fe742a6a-a9e5-438f-bb98-183c10496ffc)
 
 * Demonstração de funcionamento - Bronze Zone
 
