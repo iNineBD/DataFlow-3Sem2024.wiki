@@ -8,15 +8,16 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 # 💡Atualização do Diagrama de Entidade de Relacionamento (DER)
 ## Modelo Conceitual
 
-![data_flow_conceitual](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127275110/0bead49b-35bb-4e0f-bb84-b9606054e59f)
+![data_flow_conceitual](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/a7355b96-2438-43c0-938e-6d2f937e2716)
 
 ## Atualização do Modelo Lógico
 
-![data_flow_logico](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127275110/659d062e-cbb7-44b0-b117-0eebf138bafe)
+![data_flow_logico](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/8aba60a1-ec80-4e5f-b6be-8cbac9b18b71)
 
 # 📺Tela 
 
 * Tela de login, o usuário pode realizar seu acesso na plataforma DataFlow a partir de seu e-mail e senha previamente cadastrados, ou realizar seu primeiro acesso no link acima do botão "Entrar". 
+
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/5a8d573e-663b-4c54-864f-50b9a44e4ecd)
 
 * Tela Cadastro, onde o master realiza o cadastro dos usuários com suas informações básicas, após isso será enviado um e-mail com o token necessário para validar o primeiro acesso do novo usuário.
@@ -30,6 +31,16 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 * Tela de Navegação, ao selecionar um arquivo, o usuário pode escolher em qual etapa poderá realizar alterações, de acordo com os níveis de permissão dados pelo master.
 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/125521054/dbcfdc7d-f0fa-4133-91fd-c1904b99ecdf)
+
+* Tela de validação da Bronze Zone, o usuário responsável pela Bronze Zone devera verificar os dados e decidir se o que foi feito esta correto ou reprovado. Se reprovado o arquivo retorna para Landing Zone, se aprovado ele irá para Bronze Zone.
+
+![IMG-20240505-WA0008](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/4ecf019e-1498-4075-bc84-f41a783b88c3)
+
+* Tela Bronze zone, o usuário irá realizar o agrupamento das colunas, ou seja, ele seleciona as colunas que possuem relação entre si.
+
+![IMG-20240505-WA0009](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/18440ac7-d20c-43f4-84cf-9938e8bcb3f0)
+
+* Vídeo de demonstração da etapa Bronze Zone
 
 
 # 📝Conclusão da Sprint
