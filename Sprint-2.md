@@ -32,13 +32,15 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/125521054/dbcfdc7d-f0fa-4133-91fd-c1904b99ecdf)
 
-* Tela de Validação Bronze Zone, o usuário responsável pela Bronze Zone devera verificar os dados e decidir se o que foi feito esta correto ou reprovado. Se reprovado o arquivo retorna para Landing Zone, se aprovado ele irá para Bronze Zone.
+* Tela de Validação Bronze Zone, o usuário responsável pela Bronze Zone deverá verificar os dados e decidir se o que foi feito esta aprovado ou reprovado.
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/605bdd45-60b4-40e4-b68f-b811c4f3d4ac)
 
-* Avisos de Aprovado ou Reprovado
+* Avisos de Aprovado: ele irá para Bronze Zone.
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/21555aa6-acd1-4ce9-9280-b0a34927fab4)
+
+* Aviso de Reprovado: arquivo retorna para Landing Zone.
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/ad07ff6c-9fee-4c98-a1ad-7505b9345c83)
 
