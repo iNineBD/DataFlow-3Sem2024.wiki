@@ -44,7 +44,7 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 * Tela Bronze Zone, o usuário irá realizar o agrupamento das colunas, ou seja, ele seleciona as colunas que possuem relação entre si.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/4451d048-0f99-47d3-8a9f-d24897f6701a)
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/e75074b6-b9c1-45fc-9f78-b67dcfdc9948)
 
 * Demonstração de funcionamento - Bronze Zone
 
