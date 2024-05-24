@@ -67,7 +67,7 @@ A equipe se dedicou para as entregas de criar, visualizar e editar os DePara's, 
 Nossa equipe implementou com sucesso as funcionalidades que permitem aos parceiros ...................
 
 
-# 🗓️ClickUp [Clique aqui para saber mais](https://sharing.clickup.com/9014018291/l/h/6-901402031922-1/7151a40ba00853d)
+# 🗓️ClickUp [Clique aqui para saber mais](#)
 
 # 📉Burndown
 
