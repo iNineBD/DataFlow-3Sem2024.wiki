@@ -1,7 +1,9 @@
 <h1 align="center">🚨Sprint-3 06/05/2024 a 26/05/2024</h1>
 
 # 🎯Objetivos da Sprint
-Descrever ....
+Desenvolver funcionalidades para os parceiros de categoria Silver realize a criação, visualização e edição dos "De Para". Isso permite as definições das regras de negócio, bem como as apresentações dos resultados de forma personalizada, sem aplicar um modelo fixo, já que cada parceiro tem suas particularidades. 
+
+Para o administrador os dashboards trazem as informações para serem exibidas de mananeira quantitativa sobre os dados dos clientes, para facilitar a análise e gestão do sistema.
 
 
 # 💡Atualização do Diagrama de Entidade de Relacionamento (DER)
@@ -44,14 +46,13 @@ XXXXX imagemmmm
 
 
 
-* Tela XXXX
+* Tela Log
 
 
-* Tela XXXX
+* Dashboard
 
 
 
-* Tela XXXX
 
 * Demonstração de funcionamento - Silver Zone
 
