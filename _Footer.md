@@ -6,13 +6,18 @@ Descrever ....
 
 # 💡Atualização do Diagrama de Entidade de Relacionamento (DER)
 ## Modelo Conceitual
-xxxxxxxxxxxxxinserir imagemmm 
 
-![data_flow_conceitual](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/a7355b96-2438-43c0-938e-6d2f937e2716)
+![data_flow_conceitual](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/916d048d-6541-4109-bb6f-f5ca41690dce)
+
+
+
+
 
 ## Atualização do Modelo Lógico
-xxxxxxxxxxxxxinserir imagemmm 
-![data_flow_logico](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/8aba60a1-ec80-4e5f-b6be-8cbac9b18b71)
+
+![data_flow_logico](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/ecae25bd-dfe2-4bd1-a831-964aed1c000b)
+
+
 
 # 📺Telas 
 
@@ -66,4 +71,4 @@ Nossa equipe implementou com sucesso as funcionalidades que permitem aos parceir
 
 # 📉Burndown
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/bfca4279-c592-4d74-8c16-8f905a1f0de8)
+XXXXXX imagemmmmmmmmmmmmm
