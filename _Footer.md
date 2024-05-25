@@ -64,9 +64,8 @@ XXXXX imagemmmm
 # 📝Conclusão da Sprint
 
 Ao término da sprint, alcançamos todos os objetivos estabelecidos. Desenvolvemos uma funcionalidade completa e flexível para os parceiros da categoria Silver, focada na atribuição dos metadados e seus respectivos valores. 
-A equipe implementou com sucesso as funcionalidades de criar, editar e visualizar o DePara, permitindo aos parceiros continuar com a sistemática de verificação da etapa anterior, garantindo o controle ao fluxo do processo e precisão antes da nova fase ser iniciada. 
 
-Além disso, para o administrador já é possível a visualização de forma quantitativa e dinâmica, facilitando a interpretação e gestão dos dados integrados no sistema.
+A equipe implementou com sucesso as funcionalidades de criar, editar e visualizar o DePara, permitindo aos parceiros continuar com a sistemática de verificação da etapa anterior, garantindo o controle ao fluxo do processo e precisão antes da nova fase ser iniciada. Além disso, para o administrador já é possível a visualização de forma quantitativa e dinâmica, facilitando a interpretação e gestão dos dados integrados no sistema.
 
 
 
