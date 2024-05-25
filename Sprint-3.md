@@ -24,7 +24,7 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 * Tela de Validação: o usuário responsável pela Silver Zone deverá verificar os dados e decidir se o que foi feito na etapa da Bronze Zone esta reprovado ou aprovado.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/b88b7da3-b818-4ee7-a544-69e54c7b173c)
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/fd459e35-1695-4f4b-b7b0-624ce8fb9399)
 
 - Avisos de Reprovado: o arquivo retorna para Bronze Zone.
 
