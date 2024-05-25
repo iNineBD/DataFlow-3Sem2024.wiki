@@ -32,7 +32,7 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 - Avisos de Aprovado: o arquivo irá para Silver Zone.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/6a7aa425-0b2f-41a8-9f39-0c140e57138f)
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/c1ef3343-1ede-42bf-9df5-0cba8130edcf)
 
 
 * Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá selecionar um metadado, para atribuir um ou mais valores para o metadado selecionado. Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
