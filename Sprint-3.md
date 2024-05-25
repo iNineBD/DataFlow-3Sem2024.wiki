@@ -80,7 +80,7 @@ A equipe implementou com sucesso as funcionalidades de criar, editar e visualiza
 
 
 
-# 🗓️ClickUp [Clique aqui para saber mais](#)
+# 🗓️ClickUp [Clique aqui para saber mais](https://sharing.clickup.com/9014018291/l/h/6-901402031924-1/99b04f0e3ba7763)
 
 # 📉Burndown
 
