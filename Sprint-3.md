@@ -32,7 +32,7 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 - Avisos de Reprovado: o arquivo retorna para Bronze Zone.
 
-xxxxxxxxxxxxxinserir imagemmm 
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/52666e7a-b8f1-48f6-ac20-1bdfbeeff004)
 
 * Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá selecionar um metadado, para atribuir um ou mais valores para o metadado selecionado. Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
 
