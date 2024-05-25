@@ -29,7 +29,8 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 - Avisos de Reprovado: o arquivo retorna para Bronze Zone.
 
-![Reprovado com sucesso - Validação do Hash](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/61b5e53e-9779-4325-b906-c199a8eb2104)
+![Reprovado com sucesso - Validação do Hash](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/35b8ea43-ef12-4b15-96a9-1e1aab379c91)
+
 
 - Avisos de Aprovado: o arquivo irá para Silver Zone.
 
@@ -39,21 +40,19 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 * Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá selecionar um metadado, para atribuir um ou mais valores para o metadado selecionado. Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
 
-![Aprovado com sucesso - Validação do Hash](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/952777dc-6954-467e-b709-3e530c4d1cdc)
+
+![Criar DePara - Silver Zone](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/830122dd-41ba-4d99-8efe-cd13f5e3cee4)
 
 
 
 * Tela Visualizar DePara - Silver Zone: o usuário poderá visualizar o DePara criado na tela "Criar DePara - Silver Zone".
 
-
-
+![Visualizar DePara](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/ae789824-9bb6-44a5-8365-b0b386cbbccb)
 
 
 * Tela Editar DePara - Silver Zone: a edição desta tela, poderá ser acessada apartir da tela "Visualizar DePara - Silver Zone" (ilustrada acima). O usuário pode adicionar uma linha do metadado já criado ou ainda selecionar outro metadado, para atribuir os seus respectivos valores. Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
 
-
-
-
+![Editar DePara - Silver Zone](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/89189af5-caba-410e-bc12-b3abc31479bb)
 
 
 * Dashboard: para permitir uma visualização quantitativa, estão sendo apresentados dois tipos de dashboards, sendo:
