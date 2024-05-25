@@ -46,7 +46,7 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 * Tela Editar DePara - Silver Zone: a edição desta tela, poderá ser acessada apartir da tela "Visualizar DePara - Silver Zone" (ilustrada acima). O usuário pode adicionar uma linha do metadado já criado ou ainda selecionar outro metadado, para atribuir os seus respectivos valores. Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
 
-XXXXX imagemmmm
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/3ad8016d-ff78-4c28-8b48-d81c63dab0e0)
 
 
 
