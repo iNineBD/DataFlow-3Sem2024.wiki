@@ -49,11 +49,14 @@ XXXXX imagemmmm
 
 - Quantidade de usuário por organização:
 
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/2df3e489-f6f3-4149-8142-f4fd9d9f5306)
 
 
 - Quantidade de arquivos por etapa, sendo filtrado por organização:
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/2df3e489-f6f3-4149-8142-f4fd9d9f5306)
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/fb33d500-bf8c-4feb-bb64-050a7b63e0d0)
+
+
 
 
 
