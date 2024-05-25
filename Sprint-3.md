@@ -31,9 +31,7 @@ xxxxxxxxxxxxxinserir imagemmm
 - Avisos de Reprovado: arquivo retorna para Bronze Zone.
 xxxxxxxxxxxxxinserir imagemmm 
 
-* Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá irá iniciar a sua experiência, selecionando um metadado. Dessa forma, poderá atribuir um ou mais valores para o metadado selecionado.
-
-- Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
+* Tela Criar DePara - Silver Zone: Nesta tela, o usuário irá iniciar a sua experiência, selecionando um metadado. Dessa forma, poderá atribuir um ou mais valores para o metadado selecionado. Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
 Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
 xxxxxxxxxxxxxinserir imagemmm 
 
