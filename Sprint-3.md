@@ -32,13 +32,15 @@ xxxxxxxxxxxxxinserir imagemmm
 xxxxxxxxxxxxxinserir imagemmm 
 
 * Tela Criar DePara - Silver Zone: Nesta tela, o usuário irá iniciar a sua experiência, selecionando um metadado. Dessa forma, poderá atribuir um ou mais valores para o metadado selecionado. Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
-Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
+
 xxxxxxxxxxxxxinserir imagemmm 
 
 * Tela Visualizar DePara - Silver Zone: o usuário poderá visualizar o DePara criado na tela "Criar DePara - Silver Zone".
 
+xxxxxxxxxxxxxinserir imagemmm 
 
-* Tela Editar DePara - Silver Zone: a edição desta tela, poderá ser acessada apartir da tela "Visualizar DePara - Silver Zone" (ilustrada acima). O usuário pode excluir um metadado, adicionar uma linha do metadado já criado ou ainda selecionar outro metadado, para atribuir os seus respectivos valores.
+
+* Tela Editar DePara - Silver Zone: a edição desta tela, poderá ser acessada apartir da tela "Visualizar DePara - Silver Zone" (ilustrada acima). O usuário pode excluir um metadado, adicionar uma linha do metadado já criado ou ainda selecionar outro metadado, para atribuir os seus respectivos valores. Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
 XXXXX imagemmmm
 
 
