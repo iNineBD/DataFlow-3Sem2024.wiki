@@ -23,12 +23,15 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 # 📺Telas 
 
 * Tela de Validação: o usuário responsável pela Silver Zone deverá verificar os dados e decidir se o que foi feito na etapa da Bronze Zone esta aprovado ou reprovado. 
+
 xxxxxxxxxxxxxinserir imagemmm 
 
 - Avisos de Aprovado: o arquivo irá para Silver Zone.
+
 xxxxxxxxxxxxxinserir imagemmm 
 
 - Avisos de Reprovado: o arquivo retorna para Bronze Zone.
+
 xxxxxxxxxxxxxinserir imagemmm 
 
 * Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá selecionar um metadado, para atribuir um ou mais valores para o metadado selecionado. Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
@@ -41,6 +44,7 @@ xxxxxxxxxxxxxinserir imagemmm
 
 
 * Tela Editar DePara - Silver Zone: a edição desta tela, poderá ser acessada apartir da tela "Visualizar DePara - Silver Zone" (ilustrada acima). O usuário pode adicionar uma linha do metadado já criado ou ainda selecionar outro metadado, para atribuir os seus respectivos valores. Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
+
 XXXXX imagemmmm
 
 
