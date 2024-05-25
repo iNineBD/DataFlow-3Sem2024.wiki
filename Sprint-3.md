@@ -64,7 +64,7 @@ XXXXXXXXXXXX Imagemmmmm
 
 - Quantidade de arquivos por etapa, sendo filtrado por organização:
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/fb33d500-bf8c-4feb-bb64-050a7b63e0d0)
+XXXXXXXXXXXX Imagemmmmm
 
 
 
