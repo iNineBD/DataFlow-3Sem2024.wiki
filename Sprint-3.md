@@ -68,7 +68,7 @@ XXXXXXXXXXXX Imagemmmmm
 
 
 * Demonstração de funcionamento - Silver Zone
-
+xxxxxxxxxxxx gif
 
 
 # 📝Conclusão da Sprint
