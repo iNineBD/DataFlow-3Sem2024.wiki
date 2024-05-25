@@ -33,21 +33,25 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 - Avisos de Aprovado: o arquivo irá para Silver Zone.
 
+![Aprovado com sucesso - Validação do Hash](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/af5a6328-704a-4983-a8ae-d235aa6ce440)
 
 
 
 * Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá selecionar um metadado, para atribuir um ou mais valores para o metadado selecionado. Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/14a011ec-d645-4fad-8f38-7f391f5b03af)
+
+
 
 * Tela Visualizar DePara - Silver Zone: o usuário poderá visualizar o DePara criado na tela "Criar DePara - Silver Zone".
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/b5b38b5a-e353-40e5-8407-2ed7decf2798)
+
+
 
 
 * Tela Editar DePara - Silver Zone: a edição desta tela, poderá ser acessada apartir da tela "Visualizar DePara - Silver Zone" (ilustrada acima). O usuário pode adicionar uma linha do metadado já criado ou ainda selecionar outro metadado, para atribuir os seus respectivos valores. Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/3ad8016d-ff78-4c28-8b48-d81c63dab0e0)
+
+
 
 
 
@@ -71,7 +75,7 @@ XXXXXXXXXXXX Imagemmmmm
 
 * Demonstração de funcionamento - Silver Zone
 
-xxxxxxxxxxxx gif
+
 
 
 # 📝Conclusão da Sprint
