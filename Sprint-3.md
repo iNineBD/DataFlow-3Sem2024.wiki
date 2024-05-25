@@ -24,15 +24,16 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 * Tela de Validação: o usuário responsável pela Silver Zone deverá verificar os dados e decidir se o que foi feito na etapa da Bronze Zone esta reprovado ou aprovado.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/fd459e35-1695-4f4b-b7b0-624ce8fb9399)
+![Silver Zone - Validação do Hash](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/9207c342-1d80-43a2-8e06-5747cdd4a36a)
+
 
 - Avisos de Reprovado: o arquivo retorna para Bronze Zone.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/1e7b4202-80fb-4909-944d-a4c12e0fe8a9)
+![Reprovado com sucesso - Validação do Hash](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/61b5e53e-9779-4325-b906-c199a8eb2104)
 
 - Avisos de Aprovado: o arquivo irá para Silver Zone.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/c1ef3343-1ede-42bf-9df5-0cba8130edcf)
+
 
 
 * Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá selecionar um metadado, para atribuir um ou mais valores para o metadado selecionado. Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
