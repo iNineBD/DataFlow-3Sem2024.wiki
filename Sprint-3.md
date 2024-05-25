@@ -1,1 +1,79 @@
-.
+<h1 align="center">🚨Sprint-3 06/05/2024 a 26/05/2024</h1>
+
+# 🎯Objetivos da Sprint
+Desenvolver funcionalidades para que os parceiros Silver consigam realizar a criação, visualização e edição dos "DePara". Isso permite as definições das regras de negócio, bem como as apresentações dos resultados de forma personalizada, sem aplicar um modelo fixo, já que cada parceiro tem suas particularidades.
+
+Para o master, os dashboards trazem as informações para serem exibidas de mananeira quantitativa sobre os dados dos clientes, para facilitar a análise e gestão do sistema.
+
+# 💡Atualização do Diagrama de Entidade de Relacionamento (DER)
+## Modelo Conceitual
+
+![data_flow_conceitual](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/916d048d-6541-4109-bb6f-f5ca41690dce)
+
+
+
+
+
+## Atualização do Modelo Lógico
+
+![data_flow_logico](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/ecae25bd-dfe2-4bd1-a831-964aed1c000b)
+
+
+
+# 📺Telas 
+
+* Tela de Validação: o usuário responsável pela Silver Zone deverá verificar os dados e decidir se o que foi feito na etapa da Bronze Zone, esta aprovado ou reprovado. 
+xxxxxxxxxxxxxinserir imagemmm 
+
+- Avisos de Aprovado: ele irá para Silver Zone.
+xxxxxxxxxxxxxinserir imagemmm 
+
+- Avisos de Reprovado: arquivo retorna para Bronze Zone.
+xxxxxxxxxxxxxinserir imagemmm 
+
+* Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá irá iniciar a sua experiência, selecionando um metadado. Dessa forma, poderá atribuir um ou mais valores para o metadado selecionado.
+
+- Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
+Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
+xxxxxxxxxxxxxinserir imagemmm 
+
+* Tela Visualizar DePara - Silver Zone: o usuário poderá visualizar o DePara criado na tela "Criar DePara - Silver Zone".
+
+
+* Tela Editar DePara - Silver Zone: a edição desta tela, poderá ser acessada apartir da tela "Visualizar DePara - Silver Zone" (ilustrada acima). O usuário pode excluir um metadado, adicionar uma linha do metadado já criado ou ainda selecionar outro metadado, para atribuir os seus respectivos valores.
+XXXXX imagemmmm
+
+
+
+* Dashboard: para permitir uma visualização quantitativa, estão sendo apresentados dois tipos de dashboards, sendo:
+
+- Quantidade de usuário por organização:
+
+
+
+- Quantidade de arquivos por etapa, sendo filtrado por organização:
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/2df3e489-f6f3-4149-8142-f4fd9d9f5306)
+
+
+
+
+
+
+* Demonstração de funcionamento - Silver Zone
+
+
+
+# 📝Conclusão da Sprint
+
+Ao término da sprint, alcançamos todos os objetivos estabelecidos. Desenvolvemos uma funcionalidade completa e flexível para os parceiros da categoria Silver, focada na atribuição dos metadados e seus respectivos valores. 
+
+A equipe implementou com sucesso as funcionalidades de criar, editar e visualizar o DePara, permitindo aos parceiros continuar com a sistemática de verificação da etapa anterior, garantindo o controle ao fluxo do processo e precisão antes da nova fase ser iniciada. Além disso, para o administrador já é possível a visualização de forma quantitativa e dinâmica, facilitando a interpretação e gestão dos dados integrados no sistema.
+
+
+
+
+# 🗓️ClickUp [Clique aqui para saber mais](#)
+
+# 📉Burndown
+
+XXXXXX imagemmmmmmmmmmmmm
