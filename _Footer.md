@@ -35,7 +35,7 @@ xxxxxxxxxxxxxinserir imagemmm
 * Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá irá iniciar a sua experiência, selecionando um metadado. Dessa forma, poderá atribuir um ou mais valores para o metadado selecionado.
 
 - Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
-Além disso, o usuário pode realizar a exclusão dos metadados, caso o mesmo preencha e julgue como incorreto ou desnecessário.
+Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
 xxxxxxxxxxxxxinserir imagemmm 
 
 * Tela Visualizar DePara - Silver Zone: o usuário poderá visualizar o DePara criado na tela "Criar DePara - Silver Zone".
@@ -46,10 +46,13 @@ XXXXX imagemmmm
 
 
 
-* Tela Log
+* Dashboard: para permitir uma visualização quantitativa, estão sendo apresentados dois tipos de dashboards, sendo:
+
+- Quantidade de usuário por organização:
 
 
-* Dashboard
+
+- Quantidade de arquivos por etapa, sendo filtrado por organização:
 
 
 
@@ -59,13 +62,13 @@ XXXXX imagemmmm
 
 
 # 📝Conclusão da Sprint
-Ao término da sprint, alcançamos todos os objetivos estabelecidos. Desenvolvemos uma funcionalidade completa e flexível para os parceiros da categoria Silver, focada na atribuição dos metadados e seus respectivos valores.
-Nossa equipe implementou com sucesso as funcionalidades de criar, editar e visualizar o DePara, permitindo aos parceiros continuar com a sistemática de verificação da etapa anterior, garantindo o controle ao fluxo do processo e precisão antes da nova fase ser iniciada.
 
-A equipe se dedicou para as entregas de criar, visualizar e editar os DePara's, definidos para atribuir os valores dos metadados.
- 
+Ao término da sprint, alcançamos todos os objetivos estabelecidos. Desenvolvemos uma funcionalidade completa e flexível para os parceiros da categoria Silver, focada na atribuição dos metadados e seus respectivos valores. 
+A equipe implementou com sucesso as funcionalidades de criar, editar e visualizar o DePara, permitindo aos parceiros continuar com a sistemática de verificação da etapa anterior, garantindo o controle ao fluxo do processo e precisão antes da nova fase ser iniciada. 
 
-Nossa equipe implementou com sucesso as funcionalidades que permitem aos parceiros ...................
+Além disso, para o administrador já é possível a visualização de forma quantitativa e dinâmica, facilitando a interpretação e gestão dos dados integrados no sistema.
+
+
 
 
 # 🗓️ClickUp [Clique aqui para saber mais](#)
