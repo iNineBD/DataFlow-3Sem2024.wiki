@@ -59,13 +59,11 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 - Quantidade de usuário por organização:
 
-XXXXXXXXXXXX Imagemmmmm
-
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/44aa42bc-ad51-48f3-820f-2b2f090c3356)
 
 - Quantidade de arquivos por etapa, sendo filtrado por organização:
 
-XXXXXXXXXXXX Imagemmmmm
-
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/55cd60d4-e3cc-4ca0-a678-f84f2b46d9c0)
 
 
 * Demonstração de funcionamento - Silver Zone
