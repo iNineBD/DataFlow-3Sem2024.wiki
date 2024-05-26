@@ -86,4 +86,5 @@ A equipe implementou com sucesso as funcionalidades de criar, editar e visualiza
 
 # 📉Burndown
 
-XXXXXX imagemmmmmmmmmmmmm
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/dc6b4c74-e13a-4541-8597-abfb1f5b79d3)
+
