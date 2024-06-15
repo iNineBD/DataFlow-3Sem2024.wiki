@@ -53,4 +53,44 @@ Implementar a opção de carregamento de arquivos DePara, facilitando a importa�
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/f75caa62-1c2a-4bda-8d3c-99a4b4851336)
 
+## Log 
 
+- Os logs são registros detalhados das atividades ocorridas dentro de um sistema. Eles são fundamentais para monitoramento, auditoria e análise de problemas. Neste contexto, abordaremos dois tipos de logs: o log de arquivos e o log de usuários.
+
+### Log de Usuários
+
+- O log de arquivos tem como objetivo registrar todas as alterações realizadas em arquivos específicos dentro do sistema. Isso inclui inserções, modificações e deleções, permitindo um rastreamento detalhado do histórico de mudanças. Este tipo de log é crucial para garantir a integridade dos dados e facilitar auditorias e diagnósticos de problemas.
+
+- Na tela principal, o log do arquivo é acessado pela coluna "Histórico".
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/10d11027-d712-4435-833a-b7d491f75672)
+
+- Abre-se o Histórico de Modificações contendo todos os registros detalhados do Arquivo.
+- Tipos de Registros:
+  - Usuario: Nome do Usuario que executou a ação
+  - Estagio: Etapa onde o arquivo se encontrava no momento da ação ser executada
+  - Ação: Tipo da ação executada, INSERIR, REPROVAR, APROVAR ou ALTERAR.
+  - Observação: Especificação da ação executada
+  - Data/Hora: A data e hora que a ação foi executada
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/f9d13d8a-7182-45ba-9416-3c9338cbd880)
+
+### Log de Usuarios
+
+- O log de usuários tem como objetivo monitorar e registrar todas as atividades de login e logout dos usuários no sistema. Este log é essencial para a segurança, permitindo a detecção de acessos não autorizados, auditoria de uso e monitoramento de padrões de acesso.
+
+- Na tela principal, clique em "Controle de Usuário" no canto superior direito, somente o usuário Master tem acesso a esse controle.
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/ac83d781-ebfe-4902-92b6-595e044018d9)
+
+- Logo após, clique em "Log de Usuário".
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/33e9e8c4-2aa1-4f60-8321-a69c2d8fa249)
+
+- Na proxima tela, contém uma lista com todos os Usuários cadastrados na aplicação, clique no nome do usuario escolhido.
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/f2539d47-68e2-4ed3-8e86-4f26a43fca96)
+
+- Assim entrará no Historico de Acesso do usuario, informando data e hora que foram feito o login de acesso e o logout de saída.
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/c23219d9-1882-4460-a442-5ee8c02ed24d)
