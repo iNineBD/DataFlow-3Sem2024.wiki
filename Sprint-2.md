@@ -14,7 +14,7 @@ Para garantir um fluxo de processo preciso e controlado, implementaremos a capac
 
 ![data_flow_logico](https://github.com/iNineBD/DataFlow-3Sem2024/assets/125521054/8aba60a1-ec80-4e5f-b6be-8cbac9b18b71)
 
-# 📺Telas 
+# 📺Novas funcionalidades
 
 * Tela de Login, o usuário pode realizar seu acesso na plataforma DataFlow a partir de seu e-mail e senha previamente cadastrados ou realizar seu primeiro acesso no link acima do botão "Entrar". 
 
