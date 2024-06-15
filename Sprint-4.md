@@ -10,17 +10,18 @@ Implementar a opção de carregamento de arquivos DePara, facilitando a importa�
 
 # 📺Novas funcionalidades
 
+## Geração de arquivos YAML
+
 * A geração de arquivos YAML tem como principal objetivo facilitar a exportação, configuração e integração de dados e configurações do sistema de maneira estruturada e legível.
+- O download dos arquivos YAML ficam disponivels durante a navegação, após clicar em um arquivo da Home, podendo escolher entre as etapas.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/1597ca75-0d6f-4a2e-9959-79d7da5efb3c)
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/9e8086e5-536c-4021-9caa-833a8f2bd179)
 
-*Landing - Mostra a formatação de cada um dos metadados
+- Landing - Mostra a formatação de cada um dos metadados.
 
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/b6b9422e-42a6-4d36-935d-c471e662ec82)
+- Bronze - Mostra quais dos Hashs foram agrupados.
 
-*Bronze - 
+- Silver - Mostra e detalha todos DeParas dos seus respectivos metadados.
 
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/262aff3f-3adc-4b83-9487-c2f6b6afc9eb)
 
-*Silver - Mostra e detalha todos DeParas dos seus respectivos metadados;
-
-![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/c9f91118-e2d8-4762-998d-3704994434cd)
