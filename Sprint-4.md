@@ -25,3 +25,32 @@ Implementar a opção de carregamento de arquivos DePara, facilitando a importa�
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/262aff3f-3adc-4b83-9487-c2f6b6afc9eb)
 
+## Carregamento de arquivo de configuração DePara
+
+- O objetivo principal do carregamento de arquivos DePara é facilitar a importação e atualização das correspondências de dados (mapping). O termo "DePara" refere-se à correspondência de campos ou valores de um formato (De) para outro formato (Para), permitindo que os dados sejam transformados e utilizados de acordo com as necessidades específicas de cada parceiro.
+
+### Beneficios 
+
+- Flexibilidade: Permite aos usuários ajustar as correspondências de dados conforme necessário, adaptando-se a mudanças nos requisitos de negócios ou nos formatos de dados.
+
+- Eficiência: Automatiza o processo de importação e configuração de correspondências, economizando tempo e reduzindo o esforço manual.
+
+- Consistência: Garante que as regras de mapeamento sejam aplicadas de forma consistente em todo o sistema, reduzindo erros e melhorando a qualidade dos dados.
+
+- Personalização: Permite que cada parceiro defina suas próprias regras de correspondência de dados, atendendo a requisitos específicos sem depender de um modelo fixo.
+
+<hr>
+
+- Clicando no Botão Dourado "Upload Arquivo", abre-se uma tela de configuração e envio de arquivo.
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/8c530888-3e97-41ac-8b96-567b2cce05af)
+
+- Na tela de configuração, escolha se o arquivo contém cabeçalho e o delimtador das colunas.
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/c7fd7158-c8a3-4f3b-b495-2ebfca81a94b)
+
+- Você sera redirecionado á tela de configuração dos DeParas, caso queira modificar algum metadado, após isso, clique em "Salvar" concluirá o processo. 
+
+![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/f75caa62-1c2a-4bda-8d3c-99a4b4851336)
+
+
