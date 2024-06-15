@@ -20,7 +20,7 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 
 
-# 📺Telas e novas funcionalidades
+# 📺Novas funcionalidades
 
 * Tela de Validação: o usuário responsável pela Silver Zone deverá verificar os dados e decidir se o que foi feito na etapa da Bronze Zone esta reprovado ou aprovado.
 
