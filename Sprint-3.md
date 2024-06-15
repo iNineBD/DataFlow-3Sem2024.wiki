@@ -10,15 +10,9 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 ![data_flow_conceitual](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/916d048d-6541-4109-bb6f-f5ca41690dce)
 
-
-
-
-
 ## Atualização do Modelo Lógico
 
 ![data_flow_logico](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/ecae25bd-dfe2-4bd1-a831-964aed1c000b)
-
-
 
 # 📺Novas funcionalidades
 
@@ -40,20 +34,15 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 * Tela Criar DePara - Silver Zone: Nesta tela, o usuário deverá selecionar um metadado, para atribuir um ou mais valores para o metadado selecionado. Importante ressaltar que o metadado selecionado anteriormente, deixará de aparecer na lista de seleção.
 
-
 ![Criar DePara - Silver Zone](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/830122dd-41ba-4d99-8efe-cd13f5e3cee4)
-
-
 
 * Tela Visualizar DePara - Silver Zone: o usuário poderá visualizar o DePara criado na tela "Criar DePara - Silver Zone".
 
 ![Visualizar DePara](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/ae789824-9bb6-44a5-8365-b0b386cbbccb)
 
-
 * Tela Editar DePara - Silver Zone: a edição desta tela, poderá ser acessada apartir da tela "Visualizar DePara - Silver Zone" (ilustrada acima). O usuário pode adicionar uma linha do metadado já criado ou ainda selecionar outro metadado, para atribuir os seus respectivos valores. Além disso, o usuário pode realizar a exclusão dos metadados por linha ou de forma total.
 
 ![Editar DePara - Silver Zone](https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/89189af5-caba-410e-bc12-b3abc31479bb)
-
 
 * Dashboard: para permitir uma visualização quantitativa, estão sendo apresentados dois tipos de dashboards, sendo:
 
@@ -70,17 +59,11 @@ Para o master, os dashboards trazem as informações para serem exibidas de mana
 
 https://github.com/iNineBD/DataFlow-3Sem2024/assets/127265827/98e64e5c-4178-443d-bde9-f53fc3937aa9
 
-
-
-
 # 📝Conclusão da Sprint
 
 Ao término da sprint, alcançamos todos os objetivos estabelecidos. Desenvolvemos uma funcionalidade completa e flexível para os parceiros da categoria Silver, focada na atribuição dos metadados e seus respectivos valores. 
 
 A equipe implementou com sucesso as funcionalidades de criar, editar e visualizar o DePara, permitindo aos parceiros continuar com a sistemática de verificação da etapa anterior, garantindo o controle ao fluxo do processo e precisão antes da nova fase ser iniciada. Além disso, para o administrador já é possível a visualização de forma quantitativa e dinâmica, facilitando a interpretação e gestão dos dados integrados no sistema.
-
-
-
 
 # 🗓️ClickUp [Clique aqui para saber mais](https://sharing.clickup.com/9014018291/l/h/6-901402031924-1/99b04f0e3ba7763)
 
