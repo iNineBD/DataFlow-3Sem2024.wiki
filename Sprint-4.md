@@ -105,3 +105,4 @@ Além disso, desenvolvemos a ferramenta de upload de arquivos de configuração,
 
 Essas melhorias tornam o sistema mais robusto, seguro e fácil de usar para nossos parceiros e administradores.
 
+# 🗓️ClickUp [Clique aqui para saber mais](https://sharing.clickup.com/9014018291/l/h/6-901402031926-1/b8e3065e7467035)
