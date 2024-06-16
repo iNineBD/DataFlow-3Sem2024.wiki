@@ -106,3 +106,7 @@ Além disso, desenvolvemos a ferramenta de upload de arquivos de configuração,
 Essas melhorias tornam o sistema mais robusto, seguro e fácil de usar para nossos parceiros e administradores.
 
 # 🗓️ClickUp [Clique aqui para saber mais](https://sharing.clickup.com/9014018291/l/h/6-901402031926-1/b8e3065e7467035)
+
+# 📉Burndown
+
+[![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/185f88b4-4a48-4ea2-8a39-d268e56169b8)](https://1drv.ms/x/s!Am8LAnj9F_r0gUyu6ZSGFjramD91?e=Uu36lH)
