@@ -94,3 +94,14 @@ Implementar a opção de carregamento de arquivos DePara, facilitando a importa�
 - Assim entrará no Historico de Acesso do usuario, informando data e hora que foram feito o login de acesso e o logout de saída.
 
 ![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/c23219d9-1882-4460-a442-5ee8c02ed24d)
+
+# 📝Conclusão da Sprint
+
+Ao término desta sprint, atingimos todos os objetivos estabelecidos. Implementamos com sucesso a geração de arquivos YAML, permitindo que os usuários exportem configurações e dados de forma estruturada e legível.
+
+Também concluímos a funcionalidade de logs de usuário e de arquivos, registrando todas as atividades de login, logout e mudanças nos arquivos. Isso melhora a segurança e o monitoramento do sistema.
+
+Além disso, desenvolvemos a ferramenta de upload de arquivos de configuração, facilitando a importação de dados e correspondências de maneira eficiente e personalizada.
+
+Essas melhorias tornam o sistema mais robusto, seguro e fácil de usar para nossos parceiros e administradores.
+
