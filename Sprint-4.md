@@ -109,4 +109,4 @@ Essas melhorias tornam o sistema mais robusto, seguro e fácil de usar para noss
 
 # 📉Burndown
 
-[![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/185f88b4-4a48-4ea2-8a39-d268e56169b8)](https://1drv.ms/x/s!Am8LAnj9F_r0gUyu6ZSGFjramD91?e=Uu36lH)
+[![image](https://github.com/iNineBD/DataFlow-3Sem2024/assets/117841950/0ba5a86f-5ce2-4ece-8cfe-c26a889adba4)](https://1drv.ms/x/s!Am8LAnj9F_r0gUyu6ZSGFjramD91?e=Uu36lH)
